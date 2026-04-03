@@ -127,7 +127,7 @@ export class App {
 
   protected readonly links: PortfolioLink[] = [
     { label: 'Email', href: 'mailto:saidinesh1020@gmail.com' },
-    { label: 'GitHub', href: 'https://github.com/saidinesh1020' },
+    // { label: 'GitHub', href: 'https://github.com/saidinesh1020' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/k-sai-dinesh' },
     { label: 'Resume', href: 'assets/Sai_Dinesh_Resume.pdf' }
   ];

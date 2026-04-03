@@ -7,6 +7,7 @@ html {
 body {
   margin: 0;
   min-width: 320px;
+  overflow-x: hidden;
   font-family: 'Instrument Sans', 'Segoe UI', sans-serif;
   color: #f8fafc;
   background:
@@ -140,9 +141,57 @@ h3 {
   background: rgba(255, 255, 255, 0.04);
 }
 
+@media (max-width: 960px) {
+  .surface-card,
+  .panel {
+    border-radius: 24px;
+  }
+}
+
 @media (max-width: 640px) {
+  body::before {
+    background-size: 32px 32px;
+  }
+
   h1 {
     max-width: none;
     font-size: clamp(2.8rem, 15vw, 4rem);
+  }
+
+  h2 {
+    font-size: clamp(1.5rem, 8vw, 2rem);
+    line-height: 1.1;
+  }
+
+  h3 {
+    font-size: 1.05rem;
+  }
+
+  .eyebrow,
+  .card-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+  }
+
+  .section-heading {
+    gap: 0.65rem;
+    margin-bottom: 1.15rem;
+  }
+
+  .surface-card,
+  .panel {
+    border-radius: 20px;
+  }
+
+  .button {
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.9rem 1rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .button {
+    font-size: 0.95rem;
   }
 }

@@ -1,5 +1,7 @@
 :host {
   display: block;
+  width: 100%;
+  min-width: 0;
 }
 
 .page-shell {
@@ -11,10 +13,14 @@
 .content-grid {
   display: grid;
   gap: 1.5rem;
+  width: 100%;
+  align-items: stretch;
+  grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.8fr);
 }
 
-.content-grid {
-  grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.8fr);
+.content-grid > * {
+  width: 100%;
+  min-width: 0;
 }
 
 .lower-grid {
@@ -29,8 +35,21 @@
 
 @media (max-width: 640px) {
   .page-shell {
-    width: min(100% - 1.25rem, 1120px);
+    width: min(100% - 1rem, 1120px);
     padding-top: 1rem;
     padding-bottom: 2rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .page-shell {
+    width: min(100% - 0.75rem, 1120px);
+    padding-top: 0.75rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .content-grid,
+  .lower-grid {
+    gap: 1rem;
   }
 }

@@ -1,5 +1,7 @@
 :host {
   display: block;
+  width: 100%;
+  min-width: 0;
 }
 
 .hero {
@@ -8,14 +10,16 @@
   align-items: stretch;
   gap: 1.5rem;
   margin-bottom: 1.5rem;
+  width: 100%;
 }
 
 .hero-copy {
-  padding: 3.25rem;
+  width: 100%;
+  padding: 2.25rem;
 }
 
 .hero-role {
-  max-width: 28rem;
+  // max-width: 28rem;
   margin-top: 1.25rem;
   font-size: 1.2rem;
   color: #e2e8f0;
@@ -37,13 +41,17 @@
 }
 
 .hero-meta {
-  p{
+  display: grid;
+  gap: 0.35rem;
+
+  p {
     margin-top: 1rem;
     color: #cbd5e1;
   }
 }
 
 .hero-card {
+  width: 100%;
   padding: 2rem;
 }
 
@@ -116,14 +124,81 @@
   }
 
   .stat-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 640px) {
+  .hero {
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
   .hero-copy,
   .hero-card {
     padding: 1.35rem;
-    border-radius: 22px;
+  }
+
+  .hero-role {
+    margin-top: 1rem;
+    font-size: 1.05rem;
+  }
+
+  .hero-intro {
+    margin-top: 0.85rem;
+    font-size: 0.96rem;
+    line-height: 1.6;
+  }
+
+  .hero-actions {
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+  }
+
+  .hero-meta {
+    margin-top: 1.5rem;
+  }
+
+  .hero-meta p {
+    margin-top: 0;
+  }
+
+  .stat-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .stat {
+    padding: 0.9rem;
+  }
+
+  .stat strong {
+    font-size: 1.65rem;
+  }
+
+  .skills-list {
+    gap: 0.5rem;
+  }
+
+  .skill-chip {
+    min-height: 2.1rem;
+    padding: 0 0.7rem;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero-copy,
+  .hero-card {
+    padding: 1.1rem;
+  }
+
+  .hero-role {
+    font-size: 1rem;
+  }
+
+  .hero-intro,
+  .hero-note {
+    font-size: 0.92rem;
   }
 }

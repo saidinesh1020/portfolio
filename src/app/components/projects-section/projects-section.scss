@@ -1,23 +1,32 @@
 :host {
   display: block;
+  width: 100%;
+  min-width: 0;
 }
 
 .panel {
+  width: 100%;
   padding: 2rem;
 }
 
 .project-list {
   display: grid;
   gap: 1rem;
+  width: 100%;
+  min-width: 0;
 }
 
 .project-card {
+  width: 100%;
+  min-width: 0;
   padding: 1.2rem;
   border-radius: 22px;
   background: rgba(255, 255, 255, 0.04);
 }
 
 .project-card p {
+  min-width: 0;
+  overflow-wrap: anywhere;
   color: #b8c2d6;
   line-height: 1.7;
 }
@@ -30,22 +39,31 @@
 .project-heading {
   display: grid;
   gap: 0.75rem;
+  min-width: 0;
+}
+
+.project-heading h3 {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .project-outcome {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: fit-content;
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
   min-height: 1.7rem;
-  padding: 0 0.6rem;
+  padding: 0.35rem 0.6rem;
   border-radius: 999px;
   background: rgba(249, 168, 212, 0.12);
   border: 1px solid rgba(249, 168, 212, 0.2);
   font-size: 0.68rem;
   letter-spacing: 0.08em;
-  line-height: 1;
-  white-space: nowrap;
+  line-height: 1.25;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-word;
   text-transform: uppercase;
   color: #f9a8d4;
 }
@@ -55,6 +73,7 @@
   flex-wrap: wrap;
   gap: 0.7rem;
   margin-top: 1rem;
+  min-width: 0;
 }
 
 .tag {
@@ -63,11 +82,51 @@
   background: rgba(45, 212, 191, 0.12);
   color: #99f6e4;
   font-size: 0.9rem;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 @media (max-width: 640px) {
   .panel {
     padding: 1.35rem;
-    border-radius: 22px;
+  }
+
+  .project-card {
+    padding: 1rem;
+    border-radius: 18px;
+  }
+
+  .project-heading {
+    gap: 0.55rem;
+  }
+
+  .project-card p {
+    font-size: 0.94rem;
+    line-height: 1.6;
+  }
+
+  .tag-row {
+    gap: 0.5rem;
+  }
+
+  .tag {
+    padding: 0.38rem 0.7rem;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .panel {
+    padding: 1.1rem;
+  }
+
+  .project-card {
+    padding: 0.9rem;
+  }
+
+  .project-outcome {
+    font-size: 0.62rem;
+    padding: 0.3rem 0.5rem;
+    line-height: 1.2;
   }
 }

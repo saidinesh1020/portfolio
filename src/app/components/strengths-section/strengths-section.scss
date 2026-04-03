@@ -1,8 +1,11 @@
 :host {
   display: block;
+  width: 100%;
+  min-width: 0;
 }
 
 .panel {
+  width: 100%;
   padding: 2rem;
 }
 
@@ -24,6 +27,26 @@
 @media (max-width: 640px) {
   .panel {
     padding: 1.35rem;
-    border-radius: 22px;
+  }
+
+  .strength-list {
+    gap: 0.7rem;
+  }
+
+  .strength-list li {
+    padding: 1rem;
+    border-radius: 18px;
+    font-size: 0.94rem;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 420px) {
+  .panel {
+    padding: 1.1rem;
+  }
+
+  .strength-list li {
+    padding: 0.9rem;
   }
 }
