@@ -1,0 +1,11 @@
+<section class="panel">
+  <div class="section-heading">
+    <p class="eyebrow">Strengths</p>
+    <h2>How I like to work.</h2>
+  </div>
+  <ul class="strength-list">
+    @for (strength of strengths(); track strength) {
+      <li>{{ strength }}</li>
+    }
+  </ul>
+</section>

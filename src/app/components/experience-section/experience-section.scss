@@ -1,0 +1,48 @@
+:host {
+  display: block;
+}
+
+.panel {
+  padding: 2rem;
+}
+
+.timeline {
+  display: grid;
+  gap: 1rem;
+}
+
+.timeline-item {
+  padding: 1.2rem;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.timeline-period {
+  margin: 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #f9a8d4;
+}
+
+.timeline-company {
+  margin-top: 0.45rem;
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+.timeline-item h3 {
+  margin-top: 0.45rem;
+}
+
+.timeline-item p {
+  color: #b8c2d6;
+  line-height: 1.7;
+}
+
+@media (max-width: 640px) {
+  .panel {
+    padding: 1.35rem;
+    border-radius: 22px;
+  }
+}

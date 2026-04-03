@@ -1,0 +1,25 @@
+<section class="panel" id="projects">
+  <div class="section-heading">
+    <p class="eyebrow">Featured Work</p>
+    <h2>Selected projects with measurable impact.</h2>
+  </div>
+
+  <div class="project-list">
+    @for (project of projects(); track project.title) {
+      <article class="project-card">
+        <div class="project-topline">
+          <div class="project-heading">
+            <h3>{{ project.title }}</h3>
+            <span class="project-outcome">{{ project.outcome }}</span>
+          </div>
+        </div>
+        <p>{{ project.summary }}</p>
+        <div class="tag-row">
+          @for (item of project.stack; track item) {
+            <span class="tag">{{ item }}</span>
+          }
+        </div>
+      </article>
+    }
+  </div>
+</section>

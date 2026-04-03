@@ -1,0 +1,73 @@
+:host {
+  display: block;
+}
+
+.panel {
+  padding: 2rem;
+}
+
+.project-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.project-card {
+  padding: 1.2rem;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.project-card p {
+  color: #b8c2d6;
+  line-height: 1.7;
+}
+
+.project-topline {
+  display: block;
+  margin-bottom: 0.8rem;
+}
+
+.project-heading {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.project-outcome {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-height: 1.7rem;
+  padding: 0 0.6rem;
+  border-radius: 999px;
+  background: rgba(249, 168, 212, 0.12);
+  border: 1px solid rgba(249, 168, 212, 0.2);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  white-space: nowrap;
+  text-transform: uppercase;
+  color: #f9a8d4;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+
+.tag {
+  padding: 0.45rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(45, 212, 191, 0.12);
+  color: #99f6e4;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .panel {
+    padding: 1.35rem;
+    border-radius: 22px;
+  }
+}

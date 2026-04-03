@@ -1,0 +1,44 @@
+:host {
+  display: block;
+}
+
+.panel {
+  padding: 2rem;
+}
+
+.contact-copy {
+  color: #b8c2d6;
+  line-height: 1.7;
+}
+
+.link-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1.4rem;
+}
+
+.link-list a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0 1rem;
+  border: 1px solid rgba(226, 232, 240, 0.16);
+  border-radius: 999px;
+  color: #f8fafc;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.04);
+  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+
+.link-list a:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .panel {
+    padding: 1.35rem;
+    border-radius: 22px;
+  }
+}

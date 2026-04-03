@@ -1,0 +1,29 @@
+:host {
+  display: block;
+}
+
+.panel {
+  padding: 2rem;
+}
+
+.strength-list {
+  display: grid;
+  gap: 0.9rem;
+  padding: 0;
+  list-style: none;
+}
+
+.strength-list li {
+  padding: 1.2rem;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.04);
+  color: #b8c2d6;
+  line-height: 1.7;
+}
+
+@media (max-width: 640px) {
+  .panel {
+    padding: 1.35rem;
+    border-radius: 22px;
+  }
+}

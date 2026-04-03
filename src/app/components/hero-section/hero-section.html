@@ -1,0 +1,41 @@
+<section class="hero">
+  <div class="hero-copy surface-card">
+    <p class="eyebrow">Portfolio / 2026</p>
+    <h1>{{ profile().name }}</h1>
+    <p class="hero-role">{{ profile().role }}</p>
+    <p class="hero-intro">{{ profile().intro }}</p>
+
+    <div class="hero-actions">
+      <button class="button button-primary" type="button" (click)="scrollToProjects()">View Projects</button>
+      <a class="button button-secondary" [href]="'mailto:' + profile().email">Contact Me</a>
+    </div>
+
+    <div class="hero-meta">
+      <p>{{ profile().availability }}</p>
+      <p>{{ profile().location }}</p>
+    </div>
+  </div>
+
+  <aside class="hero-card surface-card" aria-label="Profile summary">
+    <p class="card-label">Quick Snapshot</p>
+    <div class="stat-grid">
+      @for (stat of stats(); track stat.label) {
+        <article class="stat">
+          <strong>{{ stat.value }}</strong>
+          <span>{{ stat.label }}</span>
+        </article>
+      }
+    </div>
+    <div class="skills-block">
+      <p class="skills-title">Skills</p>
+      <div class="skills-list">
+        @for (skill of skills(); track skill) {
+          <span class="skill-chip">{{ skill }}</span>
+        }
+      </div>
+    </div>
+    <p class="hero-note">
+      I enjoy turning complex requirements into simple, scalable, and user-friendly web applications.
+    </p>
+  </aside>
+</section>
