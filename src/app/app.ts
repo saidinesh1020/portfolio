@@ -26,7 +26,7 @@ import {
 })
 export class App {
   protected readonly profile: Profile = {
-    name: 'Sai Dinesh K',
+    name: 'K Sai Dinesh',
     role: 'Angular Frontend Developer | Scalable Enterprise Applications',
     intro: 'I design and develop high-performance Angular applications, specializing in dashboards, dynamic forms, and enterprise-grade user interfaces. I focus on clean architecture, seamless user experience, and scalable solutions that solve real business problems.',
     location: 'Bengaluru, India',
