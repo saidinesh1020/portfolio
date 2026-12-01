@@ -3,7 +3,7 @@
     <div class="section-heading">
       <p class="eyebrow">Portfolio</p>
       <h2 id="projects-heading">Selected work<span class="accent" aria-hidden="true">.</span></h2>
-      <p>Enterprise applications for payroll, energy compliance, banking, and venue operations.</p>
+      <p>Enterprise case studies and other Angular projects.</p>
     </div>
 
     <div class="project-grid">
@@ -33,5 +33,23 @@
         </article>
       }
     </div>
+
+    <section class="additional-work" aria-labelledby="additional-work-heading">
+      <h3 id="additional-work-heading">More projects</h3>
+      <div class="project-grid">
+        @for (project of additionalProjects(); track project.title) {
+          <article class="project-card project-body">
+            <p class="project-domain">{{ project.domain }}</p>
+            <h4>{{ project.title }}</h4>
+            <p>{{ project.summary }}</p>
+            <ul class="tag-list" aria-label="Technologies">
+              @for (item of project.stack; track item) {
+                <li>{{ item }}</li>
+              }
+            </ul>
+          </article>
+        }
+      </div>
+    </section>
   </div>
 </section>

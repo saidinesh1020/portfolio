@@ -9,7 +9,15 @@
       <a class="button button-primary" [href]="'mailto:' + profile().email">{{
         profile().email
       }}</a>
-      <a class="button button-secondary" [href]="profile().linkedin">LinkedIn</a>
+      <a
+        class="button button-secondary"
+        [href]="profile().linkedin"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="LinkedIn (opens in a new tab)"
+        >LinkedIn</a
+      >
+      <a class="button button-secondary" [href]="profile().resume" download>Download résumé</a>
     </div>
   </div>
 </section>

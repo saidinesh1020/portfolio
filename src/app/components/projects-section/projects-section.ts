@@ -1,5 +1,5 @@
 import { Component, input } from '@angular/core';
-import { FeaturedProject } from '../../portfolio.models';
+import { FeaturedProject, Project } from '../../portfolio.models';
 
 @Component({
   selector: 'app-projects-section',
@@ -9,4 +9,5 @@ import { FeaturedProject } from '../../portfolio.models';
 })
 export class ProjectsSectionComponent {
   readonly projects = input.required<FeaturedProject[]>();
+  readonly additionalProjects = input.required<Project[]>();
 }

@@ -4,7 +4,7 @@ import { ExperienceSectionComponent } from './components/experience-section/expe
 import { HeroSectionComponent } from './components/hero-section/hero-section';
 import { ProjectsSectionComponent } from './components/projects-section/projects-section';
 import { StrengthsSectionComponent } from './components/strengths-section/strengths-section';
-import { ExperienceItem, FeaturedProject, Profile, SkillGroup } from './portfolio.models';
+import { ExperienceItem, FeaturedProject, Profile, Project, SkillGroup } from './portfolio.models';
 
 @Component({
   selector: 'app-root',
@@ -23,7 +23,7 @@ export class App {
     name: 'K Sai Dinesh',
     role: 'Senior Frontend Engineer',
     intro:
-      'I design and lead the delivery of enterprise applications with Angular and TypeScript. Over eight years, I’ve built products across payroll, energy compliance, banking, and entertainment, with a focus on frontend architecture, performance, and automated testing.',
+      'I design and lead the delivery of enterprise applications with Angular and TypeScript. My work spans payroll, energy compliance, banking, and entertainment, with a focus on frontend architecture, performance, and automated testing.',
     location: 'Bengaluru, India',
     email: 'saidinesh1020@gmail.com',
     resume: 'assets/Sai_Dinesh_Resume.pdf',
@@ -88,6 +88,37 @@ export class App {
         'Built reusable components, directives, and services to reduce duplication across modules, and resolved performance and functionality issues.',
       ],
       stack: ['Angular 6–8', 'Responsive UI', 'Component architecture'],
+    },
+  ];
+
+  protected readonly additionalProjects: Project[] = [
+    {
+      title: 'Enterprise Operations Dashboard',
+      domain: 'Operations & reporting',
+      summary:
+        'An Angular dashboard for exploring large operational datasets with advanced filters, real-time charts, and report exports.',
+      stack: ['Angular', 'RxJS', 'Chart.js'],
+    },
+    {
+      title: 'Dynamic Form Engine',
+      domain: 'Form architecture',
+      summary:
+        'A form engine that uses JSON configuration to render reusable fields, apply validation, and handle conditional logic.',
+      stack: ['Angular', 'TypeScript', 'RxJS'],
+    },
+    {
+      title: 'Appointment Management System',
+      domain: 'Scheduling',
+      summary:
+        'A responsive web app for booking and managing appointments, with calendar integration and booking forms.',
+      stack: ['Angular', 'REST APIs', 'SCSS'],
+    },
+    {
+      title: 'Pipeline & Device Monitoring',
+      domain: 'Industrial monitoring',
+      summary:
+        'Real-time visibility into pipelines and connected devices as part of an enterprise compliance and monitoring application.',
+      stack: ['Angular', 'RxJS', 'REST APIs'],
     },
   ];
 

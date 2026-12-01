@@ -8,15 +8,18 @@ export interface Profile {
   linkedin: string;
 }
 
-export interface FeaturedProject {
+export interface Project {
   title: string;
   domain: string;
+  summary: string;
+  stack: string[];
+}
+
+export interface FeaturedProject extends Project {
   company: string;
   metric: string;
   outcome: string;
-  summary: string;
   contributions: string[];
-  stack: string[];
 }
 
 export interface ExperienceItem {
