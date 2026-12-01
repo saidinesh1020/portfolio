@@ -1,13 +1,31 @@
-<main class="page-shell">
-  <app-hero-section [profile]="profile" [stats]="stats" [skills]="skills" />
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" [attr.aria-label]="profile.name + ' home'">
+      <span class="brand-mark" aria-hidden="true">SD<span>.</span></span>
+      <span class="brand-name">{{ profile.name }}</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a class="nav-contact" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
 
-  <section class="content-grid">
-    <app-projects-section [projects]="featuredProjects" />
-    <app-strengths-section [strengths]="strengths" />
-  </section>
-
-  <section class="content-grid lower-grid">
-    <app-experience-section [experience]="experience" />
-    <app-contact-section [links]="links" />
-  </section>
+<main id="main-content" tabindex="-1">
+  <app-hero-section id="top" [profile]="profile" />
+  <app-projects-section [projects]="featuredProjects" />
+  <app-experience-section [experience]="experience" />
+  <app-strengths-section [groups]="skillGroups" />
+  <app-contact-section [profile]="profile" />
 </main>
+
+<footer class="container site-footer">
+  <span
+    >{{ profile.name }} <span class="footer-separator" aria-hidden="true">/</span>
+    {{ profile.location }}</span
+  >
+  <a href="#top">Back to top</a>
+</footer>

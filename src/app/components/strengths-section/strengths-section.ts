@@ -1,11 +1,11 @@
 import { Component, input } from '@angular/core';
+import { SkillGroup } from '../../portfolio.models';
 
 @Component({
   selector: 'app-strengths-section',
-  imports: [],
   templateUrl: './strengths-section.html',
   styleUrl: './strengths-section.scss',
 })
 export class StrengthsSectionComponent {
-  readonly strengths = input.required<string[]>();
+  readonly groups = input.required<SkillGroup[]>();
 }

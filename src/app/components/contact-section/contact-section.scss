@@ -1,66 +1,61 @@
-:host {
-  display: block;
-  width: 100%;
-  min-width: 0;
+.contact {
+  padding-block: clamp(3rem, 7vw, 5.5rem);
 }
-
-.panel {
-  width: 100%;
-  padding: 2rem;
+.contact-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.6rem 2rem;
+  padding: clamp(1.3rem, 5vw, 3.25rem);
+  border-radius: 1.1rem;
+  background: radial-gradient(ellipse at top right, #315c43, transparent 56%), var(--deep);
+  color: #f6fbf2;
 }
-
-.contact-copy {
-  color: #b8c2d6;
-  line-height: 1.7;
+.contact-panel h2 {
+  margin-block: 0.3rem 0.52rem;
 }
-
-.link-list {
+.contact-panel h2 span,
+.contact-panel .eyebrow {
+  color: var(--lime);
+}
+.contact-panel p:last-child {
+  color: #dce8de;
+  max-width: 44ch;
+}
+.contact-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.7rem;
-  margin-top: 1.4rem;
-}
-
-.link-list a {
-  display: inline-flex;
   align-items: center;
-  justify-content: center;
-  min-height: 3rem;
-  padding: 0 1rem;
-  border: 1px solid rgba(226, 232, 240, 0.16);
-  border-radius: 999px;
-  color: #f8fafc;
-  text-decoration: none;
-  background: rgba(255, 255, 255, 0.04);
-  transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
+  gap: 0.6rem;
+  min-width: 0;
+}
+.contact-links .button {
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.contact-links .button-primary {
+  background: var(--lime);
+  color: var(--ink);
+}
+.contact-links .button-primary:hover {
+  background: #eaf7c6;
+}
+.contact-links .button-secondary {
+  background: transparent;
+  color: white;
+  border-color: #90ac99;
+}
+.contact-links .button-secondary:hover {
+  background: #315844;
+}
+.contact-links .button:focus-visible {
+  outline-color: var(--lime);
 }
 
-.link-list a:hover {
-  transform: translateY(-2px);
-}
-
-@media (max-width: 640px) {
-  .panel {
-    padding: 1.35rem;
-  }
-
-  .contact-copy {
-    font-size: 0.94rem;
-    line-height: 1.6;
-  }
-
-  .link-list {
-    gap: 0.6rem;
-  }
-
-  .link-list a {
+@media (max-width: 24rem) {
+  .contact-links,
+  .contact-links .button {
     width: 100%;
-    min-height: 2.85rem;
-  }
-}
-
-@media (max-width: 420px) {
-  .panel {
-    padding: 1.1rem;
   }
 }

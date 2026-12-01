@@ -1,14 +1,15 @@
-<section class="panel">
-  <div class="section-heading">
-    <p class="eyebrow">Contact</p>
-    <h2>Let’s build something great together.</h2>
-  </div>
-  <p class="contact-copy">
-    Have an idea or project in mind? I’d love to hear about it and help bring it to life with clean, scalable frontend solutions.
-  </p>
-  <div class="link-list">
-    @for (link of links(); track link.label) {
-      <a [href]="link.href" target="_blank" rel="noreferrer">{{ link.label }}</a>
-    }
+<section id="contact" class="container contact" aria-labelledby="contact-heading">
+  <div class="contact-panel">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-heading">Let’s talk<span aria-hidden="true">.</span></h2>
+      <p>Get in touch about frontend engineering and technical leadership opportunities.</p>
+    </div>
+    <div class="contact-links">
+      <a class="button button-primary" [href]="'mailto:' + profile().email">{{
+        profile().email
+      }}</a>
+      <a class="button button-secondary" [href]="profile().linkedin">LinkedIn</a>
+    </div>
   </div>
 </section>

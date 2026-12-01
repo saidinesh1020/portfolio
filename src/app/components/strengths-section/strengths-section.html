@@ -1,11 +1,20 @@
-<section class="panel">
-  <div class="section-heading">
-    <p class="eyebrow">Strengths</p>
-    <h2>How I like to work.</h2>
+<section id="skills" class="section skills" aria-labelledby="skills-heading">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Toolkit</p>
+      <h2 id="skills-heading">Technical skills<span class="accent" aria-hidden="true">.</span></h2>
+    </div>
+    <div class="skills-grid">
+      @for (group of groups(); track group.title) {
+        <article class="skill-group">
+          <h3>{{ group.title }}</h3>
+          <ul class="tag-list">
+            @for (skill of group.skills; track skill) {
+              <li>{{ skill }}</li>
+            }
+          </ul>
+        </article>
+      }
+    </div>
   </div>
-  <ul class="strength-list">
-    @for (strength of strengths(); track strength) {
-      <li>{{ strength }}</li>
-    }
-  </ul>
 </section>

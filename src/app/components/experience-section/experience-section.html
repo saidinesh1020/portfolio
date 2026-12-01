@@ -1,16 +1,23 @@
-<section class="panel">
+<section id="experience" class="section container experience" aria-labelledby="experience-heading">
   <div class="section-heading">
-    <p class="eyebrow">Experience</p>
-    <h2>Recent roles and collaborations.</h2>
+    <p class="eyebrow">Career</p>
+    <h2 id="experience-heading">Experience<span class="accent" aria-hidden="true">.</span></h2>
   </div>
-  <div class="timeline">
-    @for (item of experience(); track item.period) {
-      <article class="timeline-item">
+
+  <ol class="timeline">
+    @for (item of experience(); track item.company) {
+      <li>
         <p class="timeline-period">{{ item.period }}</p>
         <h3>{{ item.role }}</h3>
         <p class="timeline-company">{{ item.company }}</p>
         <p>{{ item.detail }}</p>
-      </article>
+      </li>
     }
+  </ol>
+
+  <div class="education">
+    <h3>Education</h3>
+    <p>B.Tech in Electronics and Communication Engineering</p>
+    <p>JNTU Anantapur · 2015</p>
   </div>
 </section>

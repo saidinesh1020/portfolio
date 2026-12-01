@@ -3,20 +3,20 @@ export interface Profile {
   role: string;
   intro: string;
   location: string;
-  availability: string;
   email: string;
-}
-
-export interface Stat {
-  value: string;
-  label: string;
+  resume: string;
+  linkedin: string;
 }
 
 export interface FeaturedProject {
   title: string;
-  summary: string;
-  stack: string[];
+  domain: string;
+  company: string;
+  metric: string;
   outcome: string;
+  summary: string;
+  contributions: string[];
+  stack: string[];
 }
 
 export interface ExperienceItem {
@@ -26,7 +26,7 @@ export interface ExperienceItem {
   detail: string;
 }
 
-export interface PortfolioLink {
-  label: string;
-  href: string;
+export interface SkillGroup {
+  title: string;
+  skills: string[];
 }

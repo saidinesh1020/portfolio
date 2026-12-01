@@ -1,41 +1,42 @@
-<section class="hero">
-  <div class="hero-copy surface-card">
-    <p class="eyebrow">Portfolio / 2026</p>
-    <h1>{{ profile().name }}</h1>
-    <p class="hero-role">{{ profile().role }}</p>
+<section class="container hero" aria-labelledby="hero-heading">
+  <div class="hero-copy">
+    <p class="eyebrow">{{ profile().role }}</p>
+    <h1 id="hero-heading">{{ profile().name }}<span aria-hidden="true">.</span></h1>
     <p class="hero-intro">{{ profile().intro }}</p>
-
-    <div class="hero-actions">
-      <button class="button button-primary" type="button" (click)="scrollToProjects()">View Projects</button>
-      <a class="button button-secondary" [href]="'mailto:' + profile().email">Contact Me</a>
+    <div class="actions">
+      <a class="button button-primary" href="#projects">View selected work</a>
+      <a class="button button-secondary" [href]="profile().resume" download
+        >Download résumé <span class="download-icon" aria-hidden="true"></span
+      ></a>
     </div>
-
-    <div class="hero-meta">
-      <p>{{ profile().availability }}</p>
-      <p>{{ profile().location }}</p>
-    </div>
+    <p class="location">
+      <span class="location-pin" aria-hidden="true"></span>{{ profile().location }}
+    </p>
   </div>
 
-  <aside class="hero-card surface-card" aria-label="Profile summary">
-    <p class="card-label">Quick Snapshot</p>
-    <div class="stat-grid">
-      @for (stat of stats(); track stat.label) {
-        <article class="stat">
-          <strong>{{ stat.value }}</strong>
-          <span>{{ stat.label }}</span>
-        </article>
-      }
-    </div>
-    <div class="skills-block">
-      <p class="skills-title">Skills</p>
-      <div class="skills-list">
-        @for (skill of skills(); track skill) {
-          <span class="skill-chip">{{ skill }}</span>
-        }
+  <aside class="impact" aria-labelledby="impact-heading">
+    <div class="impact-heading">
+      <div>
+        <p class="impact-label">PRS Timekeeping · Quadsend</p>
+        <h2 id="impact-heading">Project impact</h2>
       </div>
+      <div class="impact-mark" aria-hidden="true"><i></i><i></i><i></i></div>
     </div>
-    <p class="hero-note">
-      I enjoy turning complex requirements into simple, scalable, and user-friendly web applications.
-    </p>
+    <dl>
+      <div class="impact-main">
+        <dt>Less payroll correction effort</dt>
+        <dd>60<span>%</span></dd>
+      </div>
+      <div class="impact-grid">
+        <div>
+          <dt>End-to-end tests</dt>
+          <dd>60<span>+</span></dd>
+        </div>
+        <div>
+          <dt>Regression testing, down from 2 days</dt>
+          <dd>3 <span>hrs</span></dd>
+        </div>
+      </div>
+    </dl>
   </aside>
 </section>

@@ -1,25 +1,37 @@
-<section class="panel" id="projects">
-  <div class="section-heading">
-    <p class="eyebrow">Featured Work</p>
-    <h2>Selected projects with measurable impact.</h2>
-  </div>
+<section id="projects" class="section projects" aria-labelledby="projects-heading">
+  <div class="container">
+    <div class="section-heading">
+      <p class="eyebrow">Portfolio</p>
+      <h2 id="projects-heading">Selected work<span class="accent" aria-hidden="true">.</span></h2>
+      <p>Enterprise applications for payroll, energy compliance, banking, and venue operations.</p>
+    </div>
 
-  <div class="project-list">
-    @for (project of projects(); track project.title) {
-      <article class="project-card">
-        <div class="project-topline">
-          <div class="project-heading">
-            <h3>{{ project.title }}</h3>
-            <span class="project-outcome">{{ project.outcome }}</span>
+    <div class="project-grid">
+      @for (project of projects(); track project.title) {
+        <article class="project-card">
+          <div class="project-banner">
+            <p class="project-domain">{{ project.domain }}</p>
+            <p class="project-result">
+              <strong>{{ project.metric }}</strong> <span>{{ project.outcome }}</span>
+            </p>
           </div>
-        </div>
-        <p>{{ project.summary }}</p>
-        <div class="tag-row">
-          @for (item of project.stack; track item) {
-            <span class="tag">{{ item }}</span>
-          }
-        </div>
-      </article>
-    }
+          <div class="project-body">
+            <p class="project-company">{{ project.company }}</p>
+            <h3>{{ project.title }}</h3>
+            <p>{{ project.summary }}</p>
+            <ul class="contributions">
+              @for (contribution of project.contributions; track contribution) {
+                <li>{{ contribution }}</li>
+              }
+            </ul>
+            <ul class="tag-list" aria-label="Technologies">
+              @for (item of project.stack; track item) {
+                <li>{{ item }}</li>
+              }
+            </ul>
+          </div>
+        </article>
+      }
+    </div>
   </div>
 </section>
